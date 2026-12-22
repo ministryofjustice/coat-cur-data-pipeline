@@ -1,3 +1,5 @@
+[![MOJ Repository Compliance Badge](https://github-community.service.justice.gov.uk/repository-standards/api/coat-cur-data-pipeline/badge)](https://github-community.service.justice.gov.uk/repository-standards/technical-standard/repositories/coat-cur-data-pipeline)
+
 Cloud Optimisation and Accoutability Team CUR Data Pipeline
 This repository maintains the Cloud Optimisation and Accountability Team's Cost and Usage Report)Data Pipeline.
 
